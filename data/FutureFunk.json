@@ -11,13 +11,19 @@
         {
             "user": "Zyfr 🇳🇴",
             "link": "#",
-            "percent": 12,
+            "percent": 100,
             "hz": 480
         },
         {
             "user": "Carbon4814 🇭🇺",
             "link": "#",
             "percent": 67,
+            "hz": 60
+        },
+        {
+            "user": "BATMAN",
+            "link": "#",
+            "percent": 100,
             "hz": 60
         }
     ]
